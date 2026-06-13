@@ -1,0 +1,136 @@
+AbsensiPegawai
+│
+├── app
+│   ├── Http
+│   │   ├── Controllers
+│   │   │   ├── AuthController.php
+│   │   │   ├── DashboardController.php
+│   │   │   ├── UserController.php
+│   │   │   ├── PegawaiController.php
+│   │   │   ├── JabatanController.php
+│   │   │   ├── AbsensiController.php
+│   │   │   ├── IzinController.php
+│   │   │   ├── LaporanController.php
+│   │   │   └── WelcomeController.php
+│   │   │
+│   │   └── Middleware
+│   │       ├── CekLogin.php
+│   │       ├── AdminMiddleware.php
+│   │       └── PetugasMiddleware.php
+│   │
+│   └── Models
+│       ├── User.php
+│       ├── Pegawai.php
+│       ├── Jabatan.php
+│       ├── Absensi.php
+│       └── Izin.php
+│
+├── bootstrap
+│
+├── config
+│
+├── database
+│   ├── migrations
+│   │   ├── create_users_table.php
+│   │   ├── create_jabatan_table.php
+│   │   ├── create_pegawai_table.php
+│   │   ├── create_absensi_table.php
+│   │   └── create_izin_table.php
+│   │
+│   └── seeders
+│       ├── DatabaseSeeder.php
+│       ├── UserSeeder.php
+│       ├── JabatanSeeder.php
+│       ├── PegawaiSeeder.php
+│       ├── AbsensiSeeder.php
+│       └── IzinSeeder.php
+│
+├── public
+│   ├── fotopegawai
+│   ├── suratizin
+│   ├── dist
+│   ├── plugins
+│   ├── favicon.ico
+│   ├── index.php
+│   └── robots.txt
+│
+├── resources
+│   └── views
+│
+│       ├── auth
+│       │   ├── login.blade.php
+│       │   └── lupa-password.blade.php
+│       │
+│       ├── dashboard
+│       │   ├── admin.blade.php
+│       │   ├── petugas.blade.php
+│       │   └── pegawai.blade.php
+│       │
+│       ├── user
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── edit.blade.php
+│       │
+│       ├── jabatan
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   └── edit.blade.php
+│       │
+│       ├── pegawai
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   ├── edit.blade.php
+│       │   ├── show.blade.php
+│       │   └── profile.blade.php
+│       │
+│       ├── absensi
+│       │   ├── index.blade.php
+│       │   ├── masuk.blade.php
+│       │   ├── pulang.blade.php
+│       │   ├── riwayat.blade.php
+│       │   ├── terlambat.blade.php
+│       │   └── detail.blade.php
+│       │
+│       ├── izin
+│       │   ├── index.blade.php
+│       │   ├── create.blade.php
+│       │   ├── edit.blade.php
+│       │   ├── detail.blade.php
+│       │   ├── approve.blade.php
+│       │   └── status.blade.php
+│       │
+│       ├── laporan
+│       │   ├── absensi.blade.php
+│       │   ├── pegawai.blade.php
+│       │   ├── izin.blade.php
+│       │   ├── harian.blade.php
+│       │   ├── bulanan.blade.php
+│       │   └── tahunan.blade.php
+│       │
+│       ├── layouts
+│       │   ├── app.blade.php
+│       │   ├── navbar.blade.php
+│       │   ├── footer.blade.php
+│       │   ├── sidebaradmin.blade.php
+│       │   ├── sidebarpetugas.blade.php
+│       │   └── sidebarpegawai.blade.php
+│       │
+│       └── welcome.blade.php
+│
+├── routes
+│   ├── web.php
+│   ├── api.php
+│   └── console.php
+│
+├── storage
+│   ├── app
+│   ├── framework
+│   └── logs
+│
+├── tests
+│
+├── .env
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
